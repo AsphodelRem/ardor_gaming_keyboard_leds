@@ -1,0 +1,8 @@
+{
+  "name": "Clevo Keyboard RGB",
+  "description": "Control Clevo keyboard backlight (brightness + RGB)",
+  "uuid": "clevo-rgb@asphodel",
+  "shell-version": [
+    "46"
+  ]
+}
